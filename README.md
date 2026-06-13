@@ -21,4 +21,4 @@ This project is engineered to act as the **Automated Response Module** within a 
 * **UI & Data:** `customtkinter`, `sqlite3`
 
 ## 📸 Interface Sneak Peek
-*(![alt text](file:///home/admin/Pictures/Screenshots/Screenshot%20from%202026-06-13%2006-14-42.png))*
+<img width="1409" height="821" alt="Screenshot from 2026-06-13 06-14-42" src="https://github.com/user-attachments/assets/0ac0c846-0640-4a3e-a3a3-d6e64d5e9649" />
